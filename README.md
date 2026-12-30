@@ -1,6 +1,4 @@
-# Merhaba, ben Ertunç
 
-Gazi Üniversitesi Bilgisayar Mühendisliği. Ağ teknolojileri ve algoritmalarla ilgileniyorum. Ankara'dayım.
 
 ## Projeler
 
